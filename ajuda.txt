@@ -1,0 +1,55 @@
+PETLOVELY – ARQUIVO DE AJUDA
+
+1. Sobre o sistema
+
+A PetLovely é um site de petshop desenvolvido para apresentar produtos e serviços destinados a cães e gatos, além de permitir o preenchimento de um formulário de agendamento.
+
+2. Navegação
+
+O menu principal permite acessar as seções:
+
+Início: apresentação da PetLovely.
+
+Produtos: visualização dos produtos disponíveis.
+
+Serviços: informações sobre banho e tosa.
+
+Contato: informações para entrar em contato com a loja.
+
+3. Produtos
+
+Na seção de produtos, o usuário pode visualizar imagens, descrições e preços. O botão "Ver detalhes" abre uma janela com informações adicionais sobre cada produto.
+
+4. Agendamento
+
+Na seção de agendamento, o usuário deve preencher:
+
+Dados pessoais do cliente.
+
+Dados do animal de estimação.
+
+Serviço desejado: banho ou tosa.
+
+Modalidade de atendimento: presencial ou tele-busca.
+
+Data e horário desejados.
+
+Todos os campos obrigatórios devem ser preenchidos. Também é necessário marcar a caixa de confirmação dos dados.
+
+5. Confirmação
+
+Após preencher o formulário, o usuário deve clicar no botão "Confirmar". O sistema apresenta uma mensagem com os principais dados do agendamento.
+
+6. Tecnologias utilizadas
+
+HTML5
+
+CSS3
+
+Bootstrap 5
+
+JavaScript
+
+7. Observação
+
+O sistema realiza uma demonstração de agendamento no navegador. Os dados não são armazenados em um banco de dados.
